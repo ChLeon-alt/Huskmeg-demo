@@ -1,3 +1,2 @@
 # Huskmeg-demo
-HuskMeg - digitalt utstyrsregister med QR-koder.
-index.html
+HuskMeg - digitalt utstyrsregister med QR-kode
